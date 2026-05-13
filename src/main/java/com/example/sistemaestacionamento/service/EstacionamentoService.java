@@ -116,4 +116,12 @@ public class EstacionamentoService {
     public List<Movimentacao> listarMovimentacoesFinalizadas() {
         return movimentacaoRepository.findByDataSaidaIsNotNull();
     }
+
+    public List<Veiculo> listarVeiculosCadastrados() {
+        return veiculoRepository.findAll();
+    }
+
+    public List<Vaga> listarVagas() {
+        return vagaRepository.findAll();
+    }
 }
